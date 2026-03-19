@@ -1,0 +1,159 @@
+{
+  "sheetName" : "CRFTargetList",
+  "columns" : [ "Node", "Action", "ActionKey", "SubAction", "ID", "NAME", "Record.TARGET_LIST_ID", "Record.DESCRIPTION", "Record.LOCATION", "Record.TARGET_TYPE", "Record.CRFTargetListEntry.TARGET_ID", "Record.CRFTargetListEntry.VN_ID", "Record.CRFTargetListEntry.TG_ID", "Record.CRFTargetListEntry.ORDER", "Record.CRFTargetListEntry.PRIORITY", "Record.CRFTargetListEntry.WEIGHT", "Record.CRFTargetListEntry.COST_TBL_INDEX", "Record.TARGET_LIST_SELECTION_OPTION" ],
+  "rows" : [ {
+    "rowNumber" : 2,
+    "data" : {
+      "Node" : "SBC-1",
+      "Action" : "CREATE",
+      "ActionKey" : null,
+      "SubAction" : null,
+      "ID" : "1",
+      "NAME" : "CRF Target List 1",
+      "Record.TARGET_LIST_ID" : "100",
+      "Record.DESCRIPTION" : "ingressTarget",
+      "Record.LOCATION" : "Access",
+      "Record.TARGET_TYPE" : "IBCF Trunk Group",
+      "Record.CRFTargetListEntry.TARGET_ID" : "0",
+      "Record.CRFTargetListEntry.VN_ID" : "93",
+      "Record.CRFTargetListEntry.TG_ID" : "1",
+      "Record.CRFTargetListEntry.ORDER" : "10",
+      "Record.CRFTargetListEntry.PRIORITY" : "10",
+      "Record.CRFTargetListEntry.WEIGHT" : "010",
+      "Record.CRFTargetListEntry.COST_TBL_INDEX" : "0",
+      "Record.TARGET_LIST_SELECTION_OPTION" : "Order/Priority/Weight"
+    }
+  }, {
+    "rowNumber" : 3,
+    "data" : {
+      "Node" : "SBC-1",
+      "Action" : "CREATE",
+      "ActionKey" : null,
+      "SubAction" : null,
+      "ID" : "1",
+      "NAME" : "CRF Target List 1",
+      "Record.TARGET_LIST_ID" : "100",
+      "Record.DESCRIPTION" : "ingressTarget",
+      "Record.LOCATION" : "Access",
+      "Record.TARGET_TYPE" : "IBCF Trunk Group",
+      "Record.CRFTargetListEntry.TARGET_ID" : "0",
+      "Record.CRFTargetListEntry.VN_ID" : "93",
+      "Record.CRFTargetListEntry.TG_ID" : "2",
+      "Record.CRFTargetListEntry.ORDER" : "20",
+      "Record.CRFTargetListEntry.PRIORITY" : "20",
+      "Record.CRFTargetListEntry.WEIGHT" : "020",
+      "Record.CRFTargetListEntry.COST_TBL_INDEX" : "0",
+      "Record.TARGET_LIST_SELECTION_OPTION" : "Order/Priority/Weight"
+    }
+  }, {
+    "rowNumber" : 4,
+    "data" : {
+      "Node" : "SBC-1",
+      "Action" : "DELETE",
+      "ActionKey" : null,
+      "SubAction" : null,
+      "ID" : "1",
+      "NAME" : null,
+      "Record.TARGET_LIST_ID" : "203",
+      "Record.DESCRIPTION" : null,
+      "Record.LOCATION" : null,
+      "Record.TARGET_TYPE" : null,
+      "Record.CRFTargetListEntry.TARGET_ID" : null,
+      "Record.CRFTargetListEntry.VN_ID" : null,
+      "Record.CRFTargetListEntry.TG_ID" : null,
+      "Record.CRFTargetListEntry.ORDER" : null,
+      "Record.CRFTargetListEntry.PRIORITY" : null,
+      "Record.CRFTargetListEntry.WEIGHT" : null,
+      "Record.CRFTargetListEntry.COST_TBL_INDEX" : null,
+      "Record.TARGET_LIST_SELECTION_OPTION" : null
+    }
+  }, {
+    "rowNumber" : 5,
+    "data" : {
+      "Node" : "SBC-1",
+      "Action" : "MODIFY",
+      "ActionKey" : "Record.TARGET_TYPE",
+      "SubAction" : "MOD",
+      "ID" : "1",
+      "NAME" : null,
+      "Record.TARGET_LIST_ID" : "510",
+      "Record.DESCRIPTION" : "FixedTarget",
+      "Record.LOCATION" : "Non-Access",
+      "Record.TARGET_TYPE" : null,
+      "Record.CRFTargetListEntry.TARGET_ID" : null,
+      "Record.CRFTargetListEntry.VN_ID" : null,
+      "Record.CRFTargetListEntry.TG_ID" : null,
+      "Record.CRFTargetListEntry.ORDER" : null,
+      "Record.CRFTargetListEntry.PRIORITY" : null,
+      "Record.CRFTargetListEntry.WEIGHT" : null,
+      "Record.CRFTargetListEntry.COST_TBL_INDEX" : null,
+      "Record.TARGET_LIST_SELECTION_OPTION" : "Weight/Order/Priority"
+    }
+  }, {
+    "rowNumber" : 6,
+    "data" : {
+      "Node" : "SBC-1",
+      "Action" : "MODIFY",
+      "ActionKey" : "Record.CRFTargetListEntry",
+      "SubAction" : "ADD",
+      "ID" : "1",
+      "NAME" : null,
+      "Record.TARGET_LIST_ID" : "502",
+      "Record.DESCRIPTION" : null,
+      "Record.LOCATION" : null,
+      "Record.TARGET_TYPE" : null,
+      "Record.CRFTargetListEntry.TARGET_ID" : "0",
+      "Record.CRFTargetListEntry.VN_ID" : "93",
+      "Record.CRFTargetListEntry.TG_ID" : "5",
+      "Record.CRFTargetListEntry.ORDER" : "30",
+      "Record.CRFTargetListEntry.PRIORITY" : "30",
+      "Record.CRFTargetListEntry.WEIGHT" : "030",
+      "Record.CRFTargetListEntry.COST_TBL_INDEX" : "0",
+      "Record.TARGET_LIST_SELECTION_OPTION" : null
+    }
+  }, {
+    "rowNumber" : 7,
+    "data" : {
+      "Node" : "SBC-1",
+      "Action" : "MODIFY",
+      "ActionKey" : "Record.CRFTargetListEntry",
+      "SubAction" : "DEL",
+      "ID" : "1",
+      "NAME" : null,
+      "Record.TARGET_LIST_ID" : "200",
+      "Record.DESCRIPTION" : null,
+      "Record.LOCATION" : null,
+      "Record.TARGET_TYPE" : null,
+      "Record.CRFTargetListEntry.TARGET_ID" : "0",
+      "Record.CRFTargetListEntry.VN_ID" : "93",
+      "Record.CRFTargetListEntry.TG_ID" : "3",
+      "Record.CRFTargetListEntry.ORDER" : null,
+      "Record.CRFTargetListEntry.PRIORITY" : null,
+      "Record.CRFTargetListEntry.WEIGHT" : null,
+      "Record.CRFTargetListEntry.COST_TBL_INDEX" : null,
+      "Record.TARGET_LIST_SELECTION_OPTION" : null
+    }
+  }, {
+    "rowNumber" : 8,
+    "data" : {
+      "Node" : "SBC-1",
+      "Action" : "MODIFY",
+      "ActionKey" : "Record.CRFTargetListEntry",
+      "SubAction" : "MOD",
+      "ID" : "1",
+      "NAME" : null,
+      "Record.TARGET_LIST_ID" : "200",
+      "Record.DESCRIPTION" : null,
+      "Record.LOCATION" : null,
+      "Record.TARGET_TYPE" : null,
+      "Record.CRFTargetListEntry.TARGET_ID" : "0",
+      "Record.CRFTargetListEntry.VN_ID" : "93",
+      "Record.CRFTargetListEntry.TG_ID" : "4",
+      "Record.CRFTargetListEntry.ORDER" : "40",
+      "Record.CRFTargetListEntry.PRIORITY" : "40",
+      "Record.CRFTargetListEntry.WEIGHT" : "040",
+      "Record.CRFTargetListEntry.COST_TBL_INDEX" : "0",
+      "Record.TARGET_LIST_SELECTION_OPTION" : null
+    }
+  } ]
+}

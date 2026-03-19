@@ -1,0 +1,37 @@
+{
+  "sheetName" : "CRFDATable",
+  "columns" : [ "Node", "Action", "ActionKey", "SubAction", "ID", "NAME", "Record.DIGIT_STRING", "Record.CRF_TREATMENT_ID", "Record.AREA_CODE_FOR_CALL_BARRING", "Record.PASS_VISIT_AREA_CODE_FOR_CALL_BARRING", "Record.NEGATION_FOR_CALL_BARRING", "Record.AREA_CODE" ],
+  "rows" : [ {
+    "rowNumber" : 2,
+    "data" : {
+      "Node" : "SBC-1",
+      "Action" : "CREATE",
+      "ActionKey" : null,
+      "SubAction" : null,
+      "ID" : "8",
+      "NAME" : "CRF DA Tbl 8",
+      "Record.DIGIT_STRING" : "&amp;",
+      "Record.CRF_TREATMENT_ID" : "4",
+      "Record.AREA_CODE_FOR_CALL_BARRING" : "No",
+      "Record.PASS_VISIT_AREA_CODE_FOR_CALL_BARRING" : "No",
+      "Record.NEGATION_FOR_CALL_BARRING" : "No",
+      "Record.AREA_CODE" : null
+    }
+  }, {
+    "rowNumber" : 3,
+    "data" : {
+      "Node" : "SBC-1",
+      "Action" : "MODIFY",
+      "ActionKey" : "Record",
+      "SubAction" : "MOD",
+      "ID" : "8",
+      "NAME" : null,
+      "Record.DIGIT_STRING" : "+&amp;",
+      "Record.CRF_TREATMENT_ID" : "8",
+      "Record.AREA_CODE_FOR_CALL_BARRING" : null,
+      "Record.PASS_VISIT_AREA_CODE_FOR_CALL_BARRING" : null,
+      "Record.NEGATION_FOR_CALL_BARRING" : "No",
+      "Record.AREA_CODE" : null
+    }
+  } ]
+}

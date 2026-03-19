@@ -1,0 +1,65 @@
+{
+  "sheetName" : "BorderGatewayPublishedRealmTable",
+  "columns" : [ "Node", "Action", "ActionKey", "SubAction", "ID", "NAME", "Record.BORDER_GATEWAY", "Record.PUBLISHED_REALM_ENTRY.PUBLISHED_REALM_ID" ],
+  "rows" : [ {
+    "rowNumber" : 2,
+    "data" : {
+      "Node" : "SBC-1",
+      "Action" : "CREATE",
+      "ActionKey" : null,
+      "SubAction" : null,
+      "ID" : "6",
+      "NAME" : "BGW P Realm",
+      "Record.BORDER_GATEWAY" : "1024",
+      "Record.PUBLISHED_REALM_ENTRY.PUBLISHED_REALM_ID" : "2"
+    }
+  }, {
+    "rowNumber" : 3,
+    "data" : {
+      "Node" : "SBC-1",
+      "Action" : "CREATE",
+      "ActionKey" : null,
+      "SubAction" : null,
+      "ID" : "6",
+      "NAME" : "BGW P Realm",
+      "Record.BORDER_GATEWAY" : "1024",
+      "Record.PUBLISHED_REALM_ENTRY.PUBLISHED_REALM_ID" : "3"
+    }
+  }, {
+    "rowNumber" : 4,
+    "data" : {
+      "Node" : "SBC-1",
+      "Action" : "DELETE",
+      "ActionKey" : null,
+      "SubAction" : null,
+      "ID" : "7",
+      "NAME" : null,
+      "Record.BORDER_GATEWAY" : "1027",
+      "Record.PUBLISHED_REALM_ENTRY.PUBLISHED_REALM_ID" : null
+    }
+  }, {
+    "rowNumber" : 5,
+    "data" : {
+      "Node" : "SBC-1",
+      "Action" : "MODIFY",
+      "ActionKey" : "Record.PUBLISHED_REALM_ENTRY",
+      "SubAction" : "ADD",
+      "ID" : "8",
+      "NAME" : null,
+      "Record.BORDER_GATEWAY" : "1026",
+      "Record.PUBLISHED_REALM_ENTRY.PUBLISHED_REALM_ID" : "4"
+    }
+  }, {
+    "rowNumber" : 6,
+    "data" : {
+      "Node" : "SBC-1",
+      "Action" : "MODIFY",
+      "ActionKey" : "Record.PUBLISHED_REALM_ENTRY",
+      "SubAction" : "DEL",
+      "ID" : "8",
+      "NAME" : null,
+      "Record.BORDER_GATEWAY" : "1026",
+      "Record.PUBLISHED_REALM_ENTRY.PUBLISHED_REALM_ID" : "5"
+    }
+  } ]
+}

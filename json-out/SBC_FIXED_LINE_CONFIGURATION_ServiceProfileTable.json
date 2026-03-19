@@ -1,0 +1,40 @@
+{
+  "sheetName" : "ServiceProfileTable",
+  "columns" : [ "Node", "Action", "ActionKey", "SubAction", "ID", "NAME", "Record.POLICY_ID", "Record.SERVICE_DESCRIPTION", "Record.ALLOW_ALL_IN_SESSION", "Record.MAX_INCOMING_SESSION", "Record.ALLOW_ALL_OUT_SESSION", "Record.MAX_OUTGOING_SESSION", "Record.ALLOW_ALL_IN_BANDWIDTH", "Record.MAX_INCOMING_BANDWIDTH", "Record.ALLOW_ALL_OUT_BANDWIDTH", "Record.MAX_OUTGOING_BANDWIDTH", "Record.ALLOW_ALL_TOTAL_SESSION", "Record.MAX_TOTAL_SESSION", "Record.ALLOW_ALL_TOTAL_BANDWIDTH", "Record.MAX_TOTAL_BANDWIDTH", "Record.ALLOW_ALL_TOTAL_AUDIO_BANDWIDTH", "Record.MAX_TOTAL_AUDIO_BANDWIDTH", "Record.ALLOW_ALL_TOTAL_VIDEO_BANDWIDTH", "Record.MAX_TOTAL_VIDEO_BANDWIDTH", "Record.PER_USER", "Record.ALLOW_ALL_TOTAL_CPS", "Record.MAX_TOTAL_CPS", "Record.ALLOW_ALL_IN_CPS", "Record.MAX_INCOMING_CPS", "Record.ALLOW_ALL_OUT_CPS", "Record.MAX_OUTGOING_CPS" ],
+  "rows" : [ {
+    "rowNumber" : 2,
+    "data" : {
+      "Node" : "SBC-1",
+      "Action" : "CREATE",
+      "ActionKey" : null,
+      "SubAction" : null,
+      "ID" : "2049",
+      "NAME" : "Airtel_FXS-BankOfIndia",
+      "Record.POLICY_ID" : "5",
+      "Record.SERVICE_DESCRIPTION" : "FXS-BOI-1600113415",
+      "Record.ALLOW_ALL_IN_SESSION" : "Yes",
+      "Record.MAX_INCOMING_SESSION" : "0",
+      "Record.ALLOW_ALL_OUT_SESSION" : "Yes",
+      "Record.MAX_OUTGOING_SESSION" : "0",
+      "Record.ALLOW_ALL_IN_BANDWIDTH" : "Yes",
+      "Record.MAX_INCOMING_BANDWIDTH" : "0",
+      "Record.ALLOW_ALL_OUT_BANDWIDTH" : "Yes",
+      "Record.MAX_OUTGOING_BANDWIDTH" : "0",
+      "Record.ALLOW_ALL_TOTAL_SESSION" : "Yes",
+      "Record.MAX_TOTAL_SESSION" : "0",
+      "Record.ALLOW_ALL_TOTAL_BANDWIDTH" : "Yes",
+      "Record.MAX_TOTAL_BANDWIDTH" : "0",
+      "Record.ALLOW_ALL_TOTAL_AUDIO_BANDWIDTH" : "Yes",
+      "Record.MAX_TOTAL_AUDIO_BANDWIDTH" : "0",
+      "Record.ALLOW_ALL_TOTAL_VIDEO_BANDWIDTH" : "Yes",
+      "Record.MAX_TOTAL_VIDEO_BANDWIDTH" : "0",
+      "Record.PER_USER" : "No",
+      "Record.ALLOW_ALL_TOTAL_CPS" : "No",
+      "Record.MAX_TOTAL_CPS" : "40",
+      "Record.ALLOW_ALL_IN_CPS" : "No",
+      "Record.MAX_INCOMING_CPS" : "40",
+      "Record.ALLOW_ALL_OUT_CPS" : "No",
+      "Record.MAX_OUTGOING_CPS" : "40"
+    }
+  } ]
+}

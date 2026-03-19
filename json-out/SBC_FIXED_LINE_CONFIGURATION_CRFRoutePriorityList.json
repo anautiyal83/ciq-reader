@@ -1,0 +1,20 @@
+{
+  "sheetName" : "CRFRoutePriorityList",
+  "columns" : [ "Node", "Action", "ActionKey", "SubAction", "ID", "NAME", "Record.PRIORITY_LIST_ID", "Record.DESCRIPTION", "Record.CRF_PRIORITY_LIST_TYPE", "Record.CRFRoutePriorityListEntry.PLAN_TYPE", "Record.CRFRoutePriorityListEntry.PLAN_ID" ],
+  "rows" : [ {
+    "rowNumber" : 2,
+    "data" : {
+      "Node" : "SBC-1",
+      "Action" : "CREATE",
+      "ActionKey" : null,
+      "SubAction" : null,
+      "ID" : "5",
+      "NAME" : "CRF Route Prio Tbl4",
+      "Record.PRIORITY_LIST_ID" : "4",
+      "Record.DESCRIPTION" : "Core_MSTEAM/PBXNNI",
+      "Record.CRF_PRIORITY_LIST_TYPE" : "Routing Type",
+      "Record.CRFRoutePriorityListEntry.PLAN_TYPE" : "Route",
+      "Record.CRFRoutePriorityListEntry.PLAN_ID" : "3"
+    }
+  } ]
+}

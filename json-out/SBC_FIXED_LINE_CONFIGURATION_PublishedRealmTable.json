@@ -1,0 +1,89 @@
+{
+  "sheetName" : "PublishedRealmTable",
+  "columns" : [ "Node", "Action", "ActionKey", "SubAction", "ID", "NAME", "Record.PUBLISHED_REALM_ID", "Record.PUBLISHED_REALM_NAME", "Record.IP_VERSION", "Record.SIGNALING_V4_VLAN", "Record.SIGNALING_V6_VLAN", "Record.CORE_PRIMARY_BEARER_REALM_ID", "Record.CORE_ALTERNATE_BEARER_REALM_ID", "Record.BYPASS_IPV4_DOMAIN_SUFFIX", "Record.BYPASS_IPV6_DOMAIN_SUFFIX", "Record.SPARE_ID", "Record.EIPM_INTER_MONITOR_MODE" ],
+  "rows" : [ {
+    "rowNumber" : 2,
+    "data" : {
+      "Node" : "SBC-1",
+      "Action" : "CREATE",
+      "ActionKey" : null,
+      "SubAction" : null,
+      "ID" : "5",
+      "NAME" : "P Realm",
+      "Record.PUBLISHED_REALM_ID" : "2",
+      "Record.PUBLISHED_REALM_NAME" : "PeerRealm",
+      "Record.IP_VERSION" : "v4/v6",
+      "Record.SIGNALING_V4_VLAN" : "1461",
+      "Record.SIGNALING_V6_VLAN" : "1461",
+      "Record.CORE_PRIMARY_BEARER_REALM_ID" : "2",
+      "Record.CORE_ALTERNATE_BEARER_REALM_ID" : "0",
+      "Record.BYPASS_IPV4_DOMAIN_SUFFIX" : "V4",
+      "Record.BYPASS_IPV6_DOMAIN_SUFFIX" : "V6",
+      "Record.SPARE_ID" : "0",
+      "Record.EIPM_INTER_MONITOR_MODE" : "Monitor"
+    }
+  }, {
+    "rowNumber" : 3,
+    "data" : {
+      "Node" : "SBC-1",
+      "Action" : "CREATE",
+      "ActionKey" : null,
+      "SubAction" : null,
+      "ID" : "5",
+      "NAME" : "P Realm",
+      "Record.PUBLISHED_REALM_ID" : "3",
+      "Record.PUBLISHED_REALM_NAME" : "AIRTEL-MO-REALM",
+      "Record.IP_VERSION" : "v6",
+      "Record.SIGNALING_V4_VLAN" : null,
+      "Record.SIGNALING_V6_VLAN" : "untagged",
+      "Record.CORE_PRIMARY_BEARER_REALM_ID" : "2",
+      "Record.CORE_ALTERNATE_BEARER_REALM_ID" : "0",
+      "Record.BYPASS_IPV4_DOMAIN_SUFFIX" : null,
+      "Record.BYPASS_IPV6_DOMAIN_SUFFIX" : "v6",
+      "Record.SPARE_ID" : "0",
+      "Record.EIPM_INTER_MONITOR_MODE" : "Monitor"
+    }
+  }, {
+    "rowNumber" : 4,
+    "data" : {
+      "Node" : "SBC-1",
+      "Action" : "CREATE",
+      "ActionKey" : null,
+      "SubAction" : null,
+      "ID" : "5",
+      "NAME" : "P Realm",
+      "Record.PUBLISHED_REALM_ID" : "4",
+      "Record.PUBLISHED_REALM_NAME" : "AIRTEL-MT-REALM",
+      "Record.IP_VERSION" : "v6",
+      "Record.SIGNALING_V4_VLAN" : null,
+      "Record.SIGNALING_V6_VLAN" : "untagged",
+      "Record.CORE_PRIMARY_BEARER_REALM_ID" : "2",
+      "Record.CORE_ALTERNATE_BEARER_REALM_ID" : "0",
+      "Record.BYPASS_IPV4_DOMAIN_SUFFIX" : null,
+      "Record.BYPASS_IPV6_DOMAIN_SUFFIX" : "v6",
+      "Record.SPARE_ID" : "0",
+      "Record.EIPM_INTER_MONITOR_MODE" : "Monitor"
+    }
+  }, {
+    "rowNumber" : 5,
+    "data" : {
+      "Node" : "SBC-1",
+      "Action" : "CREATE",
+      "ActionKey" : null,
+      "SubAction" : null,
+      "ID" : "5",
+      "NAME" : "P Realm",
+      "Record.PUBLISHED_REALM_ID" : "5",
+      "Record.PUBLISHED_REALM_NAME" : "ARTL-TTSL-MO-REALM",
+      "Record.IP_VERSION" : "v6",
+      "Record.SIGNALING_V4_VLAN" : null,
+      "Record.SIGNALING_V6_VLAN" : "untagged",
+      "Record.CORE_PRIMARY_BEARER_REALM_ID" : "2",
+      "Record.CORE_ALTERNATE_BEARER_REALM_ID" : "0",
+      "Record.BYPASS_IPV4_DOMAIN_SUFFIX" : null,
+      "Record.BYPASS_IPV6_DOMAIN_SUFFIX" : "v6",
+      "Record.SPARE_ID" : "0",
+      "Record.EIPM_INTER_MONITOR_MODE" : "Monitor"
+    }
+  } ]
+}

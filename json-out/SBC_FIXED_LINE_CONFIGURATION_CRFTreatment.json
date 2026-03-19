@@ -1,0 +1,19 @@
+{
+  "sheetName" : "CRFTreatment",
+  "columns" : [ "Node", "Action", "ActionKey", "SubAction", "ID", "NAME", "Record.TREATMENT_ID", "Record.DESCRIPTION", "Record.TREATMENT_TYPE", "Record.TREATMENT" ],
+  "rows" : [ {
+    "rowNumber" : 2,
+    "data" : {
+      "Node" : "SBC-1",
+      "Action" : "CREATE",
+      "ActionKey" : null,
+      "SubAction" : null,
+      "ID" : "2",
+      "NAME" : "CRF Treat2",
+      "Record.TREATMENT_ID" : "100",
+      "Record.DESCRIPTION" : "FXS-BOI-1600113415",
+      "Record.TREATMENT_TYPE" : "IBCF TG Target List",
+      "Record.TREATMENT" : "98"
+    }
+  } ]
+}

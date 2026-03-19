@@ -1,0 +1,14 @@
+{
+  "nodeType" : "SBC",
+  "activity" : "FIXED_LINE_CONFIGURATION",
+  "entries" : [ {
+    "node" : "SBC-1",
+    "crGroup" : "CR1",
+    "tables" : [ "CRFTargetList", "PeeringSDPProfileTable", "ServiceProfileTable", "BorderGatewayPublishedRealmTable", "IbcfVirtualNetworkTable", "PFEDPortTable", "PublishedRealmTable", "IbcfSipProfileTable", "IbcfTrunkGroupTable", "CRFDATable", "CRFRoutePlan", "CRFRoutePriorityList", "CRFRouteProfile", "CRFTreatment", "CRFHostURITable", "IbcfIngressTrunkGroupMappingTable" ]
+  } ],
+  "niamMapping" : {
+    "SBC-1" : "SBC-NIAM-1",
+    "SBC-2" : "SBC-NIAM-2",
+    "SBC-3" : "SBC-NIAM-3"
+  }
+}

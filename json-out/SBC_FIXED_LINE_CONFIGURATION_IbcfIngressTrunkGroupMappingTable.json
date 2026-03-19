@@ -1,0 +1,59 @@
+{
+  "sheetName" : "IbcfIngressTrunkGroupMappingTable",
+  "columns" : [ "Node", "Action", "ActionKey", "SubAction", "ID", "NAME", "Record.POLICY_ID", "Record.IBCF_VN_ID", "Record.IBCF_TG_ID", "Record.ADDRESS", "Record.PORT", "Record.RFC4904_TGRP", "Record.RFC4904_TRUNK_CONTEXT", "Record.CFED_PORT" ],
+  "rows" : [ {
+    "rowNumber" : 2,
+    "data" : {
+      "Node" : "SBC-1",
+      "Action" : "CREATE",
+      "ActionKey" : null,
+      "SubAction" : null,
+      "ID" : "6",
+      "NAME" : "TG Mapping 6",
+      "Record.POLICY_ID" : "2",
+      "Record.IBCF_VN_ID" : "2",
+      "Record.IBCF_TG_ID" : "1",
+      "Record.ADDRESS" : "172.16.15.154",
+      "Record.PORT" : "DEFAULT",
+      "Record.RFC4904_TGRP" : "NOTPRESENT",
+      "Record.RFC4904_TRUNK_CONTEXT" : "NOTPRESENT",
+      "Record.CFED_PORT" : "NOTPRESENT"
+    }
+  }, {
+    "rowNumber" : 3,
+    "data" : {
+      "Node" : "SBC-1",
+      "Action" : "CREATE",
+      "ActionKey" : null,
+      "SubAction" : null,
+      "ID" : "6",
+      "NAME" : "TG Mapping 6",
+      "Record.POLICY_ID" : "2",
+      "Record.IBCF_VN_ID" : "2",
+      "Record.IBCF_TG_ID" : "1",
+      "Record.ADDRESS" : "172.16.15.154",
+      "Record.PORT" : "DEFAULT",
+      "Record.RFC4904_TGRP" : "NOTPRESENT",
+      "Record.RFC4904_TRUNK_CONTEXT" : "NOTPRESENT",
+      "Record.CFED_PORT" : "NOTPRESENT"
+    }
+  }, {
+    "rowNumber" : 4,
+    "data" : {
+      "Node" : "SBC-1",
+      "Action" : "CREATE",
+      "ActionKey" : null,
+      "SubAction" : null,
+      "ID" : "6",
+      "NAME" : "TG Mapping 6",
+      "Record.POLICY_ID" : "2",
+      "Record.IBCF_VN_ID" : "2",
+      "Record.IBCF_TG_ID" : "1",
+      "Record.ADDRESS" : "172.16.15.154",
+      "Record.PORT" : "DEFAULT",
+      "Record.RFC4904_TGRP" : "NOTPRESENT",
+      "Record.RFC4904_TRUNK_CONTEXT" : "NOTPRESENT",
+      "Record.CFED_PORT" : "NOTPRESENT"
+    }
+  } ]
+}

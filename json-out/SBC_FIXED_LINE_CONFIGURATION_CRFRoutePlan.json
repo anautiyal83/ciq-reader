@@ -1,0 +1,35 @@
+{
+  "sheetName" : "CRFRoutePlan",
+  "columns" : [ "Node", "Action", "ActionKey", "SubAction", "ID", "NAME", "Record.RT_PLAN_ID", "Record.DESCRIPTION", "Record.ROUTE_PLAN_TYPE", "Record.TYPE", "Record.RT_PLAN_DATA_TBL_ID" ],
+  "rows" : [ {
+    "rowNumber" : 2,
+    "data" : {
+      "Node" : "SBC-1",
+      "Action" : "CREATE",
+      "ActionKey" : null,
+      "SubAction" : null,
+      "ID" : "4",
+      "NAME" : "CRF Rt Plan 4",
+      "Record.RT_PLAN_ID" : "3",
+      "Record.DESCRIPTION" : "Core_MSTEAM/PBXNNI",
+      "Record.ROUTE_PLAN_TYPE" : "Digit Analysis",
+      "Record.TYPE" : "Destination",
+      "Record.RT_PLAN_DATA_TBL_ID" : "8"
+    }
+  }, {
+    "rowNumber" : 3,
+    "data" : {
+      "Node" : "SBC-1",
+      "Action" : "MODIFY",
+      "ActionKey" : "Record",
+      "SubAction" : "MOD",
+      "ID" : "4",
+      "NAME" : null,
+      "Record.RT_PLAN_ID" : "3",
+      "Record.DESCRIPTION" : "Core_MSTEAM/PBXNNI",
+      "Record.ROUTE_PLAN_TYPE" : null,
+      "Record.TYPE" : null,
+      "Record.RT_PLAN_DATA_TBL_ID" : "9"
+    }
+  } ]
+}

@@ -1,0 +1,19 @@
+{
+  "sheetName" : "CRFHostURITable",
+  "columns" : [ "Node", "Action", "ActionKey", "SubAction", "ID", "NAME", "Record.HOST_URI", "Record.HOST_URI_TYPE", "Record.NETMASK", "Record.CRF_TREATMENT_ID" ],
+  "rows" : [ {
+    "rowNumber" : 2,
+    "data" : {
+      "Node" : "SBC-1",
+      "Action" : "CREATE",
+      "ActionKey" : null,
+      "SubAction" : null,
+      "ID" : "10",
+      "NAME" : "CRF HostURI 10",
+      "Record.HOST_URI" : "Boi6mu.pbx.mu.ims.airtel.in",
+      "Record.HOST_URI_TYPE" : "Domain",
+      "Record.NETMASK" : "0",
+      "Record.CRF_TREATMENT_ID" : "98"
+    }
+  } ]
+}

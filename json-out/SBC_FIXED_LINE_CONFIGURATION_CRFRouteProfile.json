@@ -1,0 +1,26 @@
+{
+  "sheetName" : "CRFRouteProfile",
+  "columns" : [ "Node", "Action", "ActionKey", "SubAction", "ID", "NAME", "Record.ROUTE_PROFILE_ID", "Record.DESCRIPTION", "Record.RT_PRIORITY_LIST_1", "Record.NO_MATCH_ACTION_FOR_RT_LIST1", "Record.RT_PRIORITY_LIST_2", "Record.SPARE_ID", "Record.CRF_PROG_ROUTE_PLAN", "Record.CRF_MESSAGE_MANIPULATION", "Record.CRF_ENUM_TLD", "Record.TAC_MATCHING", "Record.GNB_ID_LENGTH" ],
+  "rows" : [ {
+    "rowNumber" : 2,
+    "data" : {
+      "Node" : "SBC-1",
+      "Action" : "CREATE",
+      "ActionKey" : null,
+      "SubAction" : null,
+      "ID" : "6",
+      "NAME" : "CRF Route Pro4",
+      "Record.ROUTE_PROFILE_ID" : "7",
+      "Record.DESCRIPTION" : "ENT_To_FixedCore_EG",
+      "Record.RT_PRIORITY_LIST_1" : "6",
+      "Record.NO_MATCH_ACTION_FOR_RT_LIST1" : "Return No Match",
+      "Record.RT_PRIORITY_LIST_2" : "None",
+      "Record.SPARE_ID" : "0",
+      "Record.CRF_PROG_ROUTE_PLAN" : "Yes",
+      "Record.CRF_MESSAGE_MANIPULATION" : "No",
+      "Record.CRF_ENUM_TLD" : "No",
+      "Record.TAC_MATCHING" : "Yes",
+      "Record.GNB_ID_LENGTH" : "24"
+    }
+  } ]
+}

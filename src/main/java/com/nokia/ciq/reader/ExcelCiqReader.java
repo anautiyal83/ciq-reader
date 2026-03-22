@@ -188,15 +188,17 @@ public class ExcelCiqReader implements CiqReader {
         Row headerRow = sheet.getRow(headerRowIdx);
         int nodeCol    = findColumnIndex(headerRow, "Node");
         int crGroupCol = findColumnIndex(headerRow, "CRGroup");
-        // Collect ALL "Tables" column indices (Index sheet has two)
-        List<Integer> tablesCols = findAllColumnIndices(headerRow, "Tables");
+        // Use only the FIRST "Tables" column — the user-selection column.
+        // A second "Tables" column (separated by blank columns) is a dropdown
+        // catalog/reference and must not be read as a selection.
+        int tablesCol  = findColumnIndex(headerRow, "Tables");
 
-        if (nodeCol < 0 || crGroupCol < 0 || tablesCols.isEmpty()) {
+        if (nodeCol < 0 || crGroupCol < 0 || tablesCol < 0) {
             log.warn("Required columns not found in Index sheet");
             return index;
         }
 
-        // key: "Node|CRGroup" → NodeEntry (to deduplicate)
+        // key: "Node|CRGroup" → NodeEntry (to deduplicate rows with the same group)
         Map<String, NodeEntry> entryMap = new LinkedHashMap<>();
 
         for (int r = headerRowIdx + 1; r <= sheet.getLastRowNum(); r++) {
@@ -207,6 +209,10 @@ public class ExcelCiqReader implements CiqReader {
             String crGroup = getCellString(row.getCell(crGroupCol));
             if (isBlank(node) && isBlank(crGroup)) continue;
 
+            // Read the single selected table from the selection column
+            String table = getCellString(row.getCell(tablesCol));
+            if (isBlank(table)) continue;   // row has no table selected — skip
+
             String key = (node == null ? "" : node) + "|" + (crGroup == null ? "" : crGroup);
             NodeEntry entry = entryMap.computeIfAbsent(key, k -> {
                 NodeEntry e = new NodeEntry();
@@ -215,12 +221,8 @@ public class ExcelCiqReader implements CiqReader {
                 return e;
             });
 
-            // Collect table names from all "Tables" columns
-            for (int col : tablesCols) {
-                String table = getCellString(row.getCell(col));
-                if (!isBlank(table) && !entry.getTables().contains(table)) {
-                    entry.getTables().add(table);
-                }
+            if (!entry.getTables().contains(table)) {
+                entry.getTables().add(table);
             }
         }
 

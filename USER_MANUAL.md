@@ -102,15 +102,26 @@ Maps each node name to its NIAM login ID.
 
 ### 4.2 `Index` sheet
 
-Maps each node/CRGroup combination to the list of tables to configure.
+Maps each (Node, CRGroup) combination to the table selected for that change request row.
 
 | Column | Description | Example |
 |--------|-------------|---------|
 | `Node` | Node name | `SBC-1` |
 | `CRGroup` | Change request group | `CR1` |
-| `Tables` | Table name(s) to configure | `CRFTargetList` |
+| `Tables` | The **one** table selected for this row (dropdown) | `CRFTargetList` |
 
-> The sheet may have more than one `Tables` column — all are collected.
+**Row-per-table design:** Each row in the Index sheet selects exactly **one** table from the dropdown for a given (Node, CRGroup). Multiple rows with the same (Node, CRGroup) accumulate into a single entry whose `tables` list contains all selected tables.
+
+```
+Node   | CRGroup | Tables
+-------|---------|---------------------------
+SBC-1  | CR1     | CRFTargetList          ← row selects one table
+SBC-1  | CR1     | PeeringSDPProfileTable ← another row, same group
+SBC-1  | CR2     | ServiceProfileTable    ← different CRGroup → separate entry
+SBC-2  | CR1     | IbcfTrunkGroupTable
+```
+
+> **Important — catalog column:** The Index sheet may contain a second column also labelled `Tables` (separated from the main columns by blank columns). This is a **dropdown catalog** column for visual reference only and is **not** read as a selection. Only the first `Tables` column is used.
 
 ### 4.3 Data sheets (one per table)
 
@@ -167,15 +178,15 @@ Record.CRFTargetListEntry.COST_TBL_INDEX
   "nodeType": "SBC",
   "activity": "FIXED_LINE_CONFIGURATION",
   "entries": [
-    {
-      "node": "SBC-1",
-      "crGroup": "CR1",
-      "tables": ["CRFTargetList", "PeeringSDPProfileTable"]
-    }
+    { "node": "SBC-1", "crGroup": "CR1", "tables": ["CRFTargetList", "PeeringSDPProfileTable", "PFEDPortTable"] },
+    { "node": "SBC-1", "crGroup": "CR2", "tables": ["BorderGatewayPublishedRealmTable", "ServiceProfileTable"] },
+    { "node": "SBC-2", "crGroup": "CR1", "tables": ["IbcfTrunkGroupTable", "CRFDATable"] },
+    { "node": "SBC-3", "crGroup": "CR1", "tables": ["CRFRoutePlan", "CRFTreatment"] }
   ],
   "niamMapping": {
     "SBC-1": "SBC-NIAM-1",
-    "SBC-2": "SBC-NIAM-2"
+    "SBC-2": "SBC-NIAM-2",
+    "SBC-3": "SBC-NIAM-3"
   }
 }
 ```
@@ -184,8 +195,8 @@ Record.CRFTargetListEntry.COST_TBL_INDEX
 |-------|-------------|
 | `nodeType` | Node type passed at runtime (e.g. `SBC`) |
 | `activity` | Activity name passed at runtime |
-| `entries` | One entry per unique Node/CRGroup pair from the Index sheet |
-| `entries[].tables` | Ordered list of tables for that node/group |
+| `entries` | One entry per unique (Node, CRGroup) pair; rows with the same pair are merged |
+| `entries[].tables` | Ordered list of tables selected for that node/group (one per Index row) |
 | `niamMapping` | Node name → NIAM login ID from Node_ID sheet |
 
 ### 5.2 Table file — `{NODE_TYPE}_{ACTIVITY}_{TableName}.json`
@@ -443,6 +454,8 @@ row.get("Node")           // convenience shorthand for getData().get("Node")
 | Index has 0 tables | `Index` sheet header not found within first 10 rows | Ensure the Index sheet has `Node`, `CRGroup`, `Tables` columns in the first 10 rows |
 | NIAM mapping is empty | `Node_ID` sheet missing or header not found | Ensure `Node_ID` sheet exists with `Node` and `NIAM` column headers |
 | Rows missing from output | Blank rows between data rows | Expected — blank rows are skipped automatically |
+| Index has fewer entries than expected | Rows with blank (Node, CRGroup) are skipped | Fill in the Node and CRGroup columns for every row in the Index sheet |
+| A table appears under the wrong node/CRGroup | Second `Tables` column (catalog column) was read | Expected to be fixed automatically — only the first `Tables` column is used |
 | Numeric values appear as decimals (e.g. `1.0`) | Cell formatted as numeric with decimal | Not expected — the reader converts whole numbers to integers automatically; check for formula cells |
 | `OutOfMemoryError` | Very large CIQ file | Increase JVM heap: `java -Xmx512m -jar ciq-reader-1.0.0-cli.jar ...` |
 | `Apache POI version conflict detected` | Consuming app has an older Apache POI on its classpath | See section below |
